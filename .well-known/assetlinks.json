@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jezdad.raumstudio",
+      "sha256_cert_fingerprints": [
+        "EF:C4:FB:B4:18:D7:1D:A0:80:CD:92:2D:06:7A:CE:5B:BA:9F:9E:CE:5A:E6:DF:46:38:FF:17:97:98:E9:70:8D"
+      ]
+    }
+  }
+]
