@@ -1,7 +1,7 @@
 // Damit die App auch ohne Internet startet. Mit Netz wird immer die neueste Version geladen.
 // VERSION und FILES traegt der Build ein (siehe vite.config.js).
-const VERSION = '666eb86d38';
-const FILES = ["./","manifest.webmanifest","icons/icon-192.png","assets/index-DqEmsfoM.js"];
+const VERSION = '15ce7f1019';
+const FILES = ["./","manifest.webmanifest","icons/icon-192.png","assets/index-DQDrTH3f.js"];
 const CACHE = `raumstudio-${VERSION}`;
 
 self.addEventListener('install', (e) => {
