@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RaumStudio</title>
+  <meta name="theme-color" content="#171b21">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <style>:root{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}body{color:#e8ecf1;background:#171b21;min-height:100vh;margin:0;font:18px/1.55 Segoe UI,Roboto,system-ui,sans-serif}#xr{pointer-events:none;position:fixed;inset:0}.running #xr{pointer-events:auto}main{max-width:620px;margin:0 auto;padding:9vh 24px 48px;position:relative}.running main{display:none}h1{margin:0 0 12px;font-size:46px;line-height:1.1}p{color:#b9c2cd;margin:0 0 20px}button{color:#fff;cursor:pointer;background:#2b9c90;border:0;border-radius:14px;padding:20px 34px;font:600 22px/1 inherit}button:hover{background:#36b8aa}button:focus-visible,a:focus-visible{outline-offset:3px;outline:3px solid #fff}button:disabled{color:#929ca8;cursor:default;background:#3a424e}#status{color:#e8ecf1;min-height:28px;margin:16px 0 36px}ol{color:#b9c2cd;padding-left:24px}li{margin-bottom:8px}a{color:#6fdbd0}.nosim{display:none}.dev:not(.sim) .nosim{display:block}</style>
+  <script type="module" crossorigin src="./assets/index-DqEmsfoM.js"></script>
+</head>
+<body>
+  <main>
+    <h1>RaumStudio</h1>
+    <p>Streich deine Wände, tausch den Boden, stell die Möbel um und schau dir das Ergebnis direkt in deinem Raum an.</p>
+    <button id="start" disabled>Raum öffnen</button>
+    <p id="status" role="status">Einen Moment …</p>
+    <ol>
+      <li>Beim ersten Start fragt die Quest, ob die Seite deine Raumdaten nutzen darf. Bitte erlauben.</li>
+      <li>Ist der Raum noch nicht gescannt, startet der Raumscan der Quest von selbst.</li>
+      <li>Wand, Boden oder Möbel anvisieren, Trigger drücken, Farbe wählen.</li>
+    </ol>
+    <p class="nosim">Ohne Brille am PC ausprobieren: <a href="?sim=sunlit_living_room">Wohnzimmer</a>, <a href="?sim=bedroom">Schlafzimmer</a> oder <a href="?sim=home_office">Büro</a> simulieren.</p>
+  </main>
+</body>
+</html>
